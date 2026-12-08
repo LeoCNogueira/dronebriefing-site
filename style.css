@@ -244,3 +244,15 @@ h3 { font-size: 1.15rem; margin: 0 0 .35em; }
   .barra-fixa span { font-size: .9rem; font-weight: 700; }
   body.landing { padding-bottom: 84px; }
 }
+
+/* Android (1.0, Brazil) */
+.android-grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 28px; }
+.secao.alt .android-grade .cartao { background: var(--bg); }
+.android-grade ul { margin: 10px 0 0; padding-left: 1.1em; color: var(--muted); }
+.android-grade li { margin: 4px 0; }
+.android-selo { margin: 28px 0 0; }
+.android-selo .selo { display: inline-block; }
+/* Google's badge PNGs carry transparent padding: these sizes make the visible badge as tall as the App Store one. */
+.selo img.play { height: 68px; margin: -8px 0; }
+.selo img.play-en { height: 77px; margin: -12.5px -12.7px; }
+@media (max-width: 900px) { .android-grade { grid-template-columns: 1fr; } }
