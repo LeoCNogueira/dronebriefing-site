@@ -25,7 +25,7 @@
 <main class="texto">
   <div class="largura">
     <h1>Android Privacy Policy</h1>
-    <p class="atualizado">Last updated: December 9, 2026</p>
+    <p class="atualizado">Last updated: December 10, 2026</p>
     <p>Drone Briefing for Android helps you decide whether you can fly a drone at a place and time. It is built to work on your phone, with no account and no tracking. On iPhone, iPad or Apple Watch? See the <a href="privacy.html">iPhone app's policy</a>.</p>
 
     <h2>Data we collect</h2>
@@ -33,6 +33,10 @@
 
     <h2>Location</h2>
     <p>With your permission, the app uses your phone's approximate location, only while it is open, to show the weather and rules where you are. The coordinate is rounded to about 1 km before it leaves the phone and goes only to Apple Weather (WeatherKit), to fetch the forecast; in Brazil and the US, to aviationweather.gov, for the nearest airport's observation and forecast; and, in the US, to the FAA, the NWS and the National Park Service, for the airspace, the warnings and national park boundaries. The places you save and your settings stay on the phone.</p>
+    <p>With alerts or widgets on, the app also fetches the forecast in the background, with the same rounded coordinate of the places you chose or of the last place where it was open; it never asks for your location in the background. Alerts and reminders are local notifications, planned on the phone: no server sends notifications.</p>
+
+    <h2>Photos, videos and drone records</h2>
+    <p>When you make a flight receipt, the app reads on the phone only the photos, videos and .SRT file you pick; to read where the photos were taken, it asks for the permission to access media locations. The files never leave the phone: only the flight's coordinate, rounded to about 1 km, goes to Apple Weather, for that hour's weather, and to the address search, for the place's name. The DJI Fly records folder you import is also read on the phone.</p>
 
     <h2>What the app asks online</h2>
     <table class="tabela">
@@ -47,14 +51,14 @@
       <tr><td>INMET</td><td>Weather warnings</td><td>Nothing: the app downloads the list and checks the place on the phone</td></tr>
       <tr><td>DECEA (AISWEB)</td><td>Brazil's NOTAMs</td><td>Nothing about you or the place: the app downloads the country's list and checks the place on the phone</td></tr>
       <tr><td>DECEA (SARPAS public lookup)</td><td>An authorization's status, area and hours, when you add or open one</td><td>Only the protocol you pasted, nothing about you or the place</td></tr>
-      <tr><td>Google Maps</td><td>The Map tab</td><td>The map area shown; Google's SDK also collects technical usage and crash data, under Google's policy</td></tr>
+      <tr><td>Google Maps</td><td>The map on the Map tab, in the light planner and in the flight receipt</td><td>The map area shown; Google's SDK also collects technical usage and crash data, under Google's policy</td></tr>
       <tr><td>Address search (Android's Geocoder, usually Google's)</td><td>Finding and naming places</td><td>The text you type and, to name a point, the rounded coordinate</td></tr>
       <tr><td>Raven Drone Videos token server</td><td>A short-lived token to use Apple Weather, in the app installed from the store</td><td>A random identifier for this installation and Google Play Integrity's attestation. The server never receives your location and neither stores nor logs this data</td></tr>
     </table>
     <p>DECEA's airspace zones ship inside the app; the check runs on the phone. These services also receive the connection's IP address, as with any internet access, under their own policies.</p>
 
     <h2>Data kept on the phone</h2>
-    <p>The latest forecasts, Kp, warnings, NOTAMs, saved places, settings, your pilot details, fleet, insurance and authorizations are kept in the app's private storage so it works without internet. Android backup is turned off for the app. None of it is sent to the developer.</p>
+    <p>The latest forecasts, Kp, warnings, NOTAMs, saved places, settings, your pilot details and documents, fleet, insurance, authorizations, flight log, imported DJI Fly records, jobs with their signatures and the PDFs you make are kept in the app's private storage so it works without internet. Android backup is turned off for the app. None of it is sent to the developer.</p>
 
     <h2>Purchases</h2>
     <p>The Drone Briefing Pro subscription and purchase are processed by Google Play, under Google's Privacy Policy. The developer receives no payment data or personal information. The app only asks Google Play whether Pro is active.</p>
