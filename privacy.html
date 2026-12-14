@@ -25,11 +25,11 @@
 <main class="texto">
   <div class="largura">
     <h1>Política de Privacidade</h1>
-    <p class="atualizado">Última atualização: 28 de novembro de 2026</p>
+    <p class="atualizado">Última atualização: 14 de dezembro de 2026</p>
     <p>O Drone Briefing é um app para iPhone, iPad e Apple Watch que ajuda a decidir se dá para voar de drone num local e horário. Ele foi feito para funcionar no seu aparelho, sem conta e sem rastreio. Usa Android? Veja a <a href="privacy-android.html">política do app para Android</a>.</p>
 
     <h2>Dados que coletamos</h2>
-    <p>Nenhum. O Drone Briefing não tem contas, não exibe anúncios, não usa ferramentas de análise ou rastreamento e não envia ao desenvolvedor nenhuma informação sobre você ou o uso do app.</p>
+    <p>Nenhum. O Drone Briefing não tem contas, não exibe anúncios, não usa ferramentas de análise ou rastreamento e não envia ao desenvolvedor nenhuma informação sobre você ou o uso do app. A única coisa que passa por um servidor nosso é o pedido ao SARPAS, quando você conecta a sua conta e envia, e ele não é guardado (veja <a href="#sarpas">Pedidos ao SARPAS</a>).</p>
 
     <h2>Localização</h2>
     <p>Com a sua permissão, o app usa a localização do aparelho para mostrar o clima e as regras de onde você está. A coordenada é arredondada para cerca de 1 km antes de sair do aparelho e vai apenas para o Apple Weather (WeatherKit), para buscar a previsão, para o aviationweather.gov, para a observação e a previsão do aeródromo mais próximo, e, quando o local está nos Estados Unidos, para os serviços públicos da FAA, do NWS e do National Park Service listados abaixo. Os locais que você salva ficam no aparelho. A busca de endereços e o mapa usam o Apple Maps.</p>
@@ -41,6 +41,7 @@
       <tr><td>NOAA (EUA)</td><td>Índice Kp</td><td>Nada sobre você ou o local</td></tr>
       <tr><td>INMET</td><td>Avisos meteorológicos</td><td>Nada: o app baixa a lista de avisos e confere o local no aparelho</td></tr>
       <tr><td>DECEA (consulta pública do SARPAS)</td><td>Conferir um protocolo de autorização, quando você pede</td><td>Só o número do protocolo</td></tr>
+      <tr><td>DECEA (SARPAS, pelo servidor da Raven)</td><td>Conectar a sua conta, pedir e acompanhar autorizações de voo, só quando você usa</td><td>O token do SARPAS e o pedido que você envia (veja abaixo)</td></tr>
       <tr><td>DECEA (AISWEB)</td><td>NOTAM do Brasil</td><td>Nada sobre você ou o local: o app baixa a lista do país e confere o local no aparelho</td></tr>
       <tr><td>FAA UAS Data Exchange (EUA)</td><td>Espaço aéreo, grade LAANC e áreas restritas</td><td>Uma área de cerca de 3 km em volta da coordenada arredondada</td></tr>
       <tr><td>FAA, restrições temporárias (TFR, EUA)</td><td>Restrições de voo temporárias</td><td>Nada sobre você ou o local: o app baixa a lista do país e confere o local no aparelho</td></tr>
@@ -49,6 +50,12 @@
       <tr><td>National Park Service (EUA)</td><td>Limites dos parques nacionais</td><td>Uma área de cerca de 3 km em volta da coordenada arredondada</td></tr>
     </table>
     <p>Esses serviços recebem também o endereço IP da conexão, como em qualquer acesso à internet, conforme as políticas de cada um.</p>
+
+    <h2 id="sarpas">Pedidos ao SARPAS (Brasil)</h2>
+    <p>Se você conectar a sua conta do SARPAS, o app guarda no Keychain do aparelho o token que você criou no SARPAS e a sessão aberta com ele. O app nunca pede a sua senha do SARPAS ou do gov.br.</p>
+    <p>Para montar o pedido, o app lê no DECEA os dados da sua conta (nome, piloto, aeronaves e perfis de operação) e, quando você abre a tela do SARPAS, confere o andamento dos pedidos que enviou pelo app. Esses dados aparecem no app e não são guardados por nós.</p>
+    <p>Quando você verifica a área ou envia um pedido, vão ao DECEA a área do voo (com as coordenadas exatas que você escolheu), a altura, o horário, as aeronaves, o piloto, o nome da operação e os anexos que você incluiu. Tudo isso passa pelo servidor da Raven (Cloudflare Workers), que existe porque o DECEA exige que a chave do Provider fique num servidor. O servidor repassa ao DECEA e não guarda nada; os registros técnicos dele têm só a rota, o código da resposta e a duração. Para aceitar só cópias verdadeiras do app, ele usa o App Attest da Apple, que não identifica você. O DECEA trata os dados conforme a política dele, como num pedido feito no site do SARPAS.</p>
+    <p>O app guarda no aparelho a lista dos pedidos que você enviou (protocolo, horário, local e estado), sem CPF, e-mail ou token. Para desconectar, toque em Desconectar no app; se quiser, revogue também o token no SARPAS.</p>
 
     <h2>Carteira e central do piloto</h2>
     <p>Foto, nome, CPF, documentos, apólices de seguro, aeronaves, baterias, manutenção, protocolos, horas de voo, o diário de voo, os trabalhos e a assinatura que você cadastra ficam guardados apenas no aparelho (e no backup do iCloud do próprio aparelho, se você o usa). Os registros de voo do DJI Fly são lidos no aparelho, só quando você os escolhe, e o app não faz login na DJI. Nada disso é enviado ao desenvolvedor. Quando você compartilha um comprovante, o dossiê, o PDF de um trabalho, ou o recibo de um voo, o envio é feito por você, para quem você escolher. As últimas previsões, o Kp, os avisos e os NOTAM também ficam guardados no aparelho, para o app funcionar sem internet.</p>
