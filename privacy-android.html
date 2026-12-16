@@ -25,11 +25,11 @@
 <main class="texto">
   <div class="largura">
     <h1>Política de Privacidade para Android</h1>
-    <p class="atualizado">Última atualização: 10 de dezembro de 2026</p>
+    <p class="atualizado">Última atualização: 16 de dezembro de 2026</p>
     <p>O Drone Briefing para Android ajuda a decidir se dá para voar de drone num local e horário. Ele foi feito para funcionar no seu aparelho, sem conta e sem rastreio. Usa iPhone, iPad ou Apple Watch? Veja a <a href="privacy.html">política do app para iPhone</a>.</p>
 
     <h2>Dados que coletamos</h2>
-    <p>Nenhum dado pessoal. O app não tem contas, não exibe anúncios, não usa ferramentas de análise nem de relatório de falhas e não envia ao desenvolvedor nenhuma informação sobre você ou o uso do app.</p>
+    <p>Nenhum dado pessoal. O app não tem contas, não exibe anúncios, não usa ferramentas de análise nem de relatório de falhas e não envia ao desenvolvedor nenhuma informação sobre você ou o uso do app. A única coisa que passa por um servidor nosso para chegar a outro lugar é o pedido ao SARPAS, quando você conecta a sua conta e envia, e ele não é guardado (veja <a href="#sarpas">Pedidos ao SARPAS</a>).</p>
 
     <h2>Localização</h2>
     <p>Com a sua permissão, o app usa a localização aproximada do aparelho, só enquanto está aberto, para mostrar o clima e as regras de onde você está. A coordenada é arredondada para cerca de 1 km antes de sair do aparelho e vai apenas para o Apple Weather (WeatherKit), para buscar a previsão; no Brasil e nos EUA, para o aviationweather.gov, para a observação e a previsão do aeródromo mais próximo; e, nos EUA, para a FAA, o NWS e o National Park Service, para o espaço aéreo, os avisos e os limites dos parques nacionais. Os locais que você salva e os seus ajustes ficam no aparelho.</p>
@@ -51,11 +51,18 @@
       <tr><td>INMET</td><td>Avisos meteorológicos</td><td>Nada: o app baixa a lista de avisos e confere o local no aparelho</td></tr>
       <tr><td>DECEA (AISWEB)</td><td>NOTAM do Brasil</td><td>Nada sobre você ou o local: o app baixa a lista do país e confere o local no aparelho</td></tr>
       <tr><td>DECEA (consulta pública do SARPAS)</td><td>Situação, área e horário de uma autorização, quando você adiciona ou abre uma</td><td>Só o protocolo que você colou, nada sobre você ou o local</td></tr>
+      <tr><td>DECEA (SARPAS, pelo servidor da Raven)</td><td>Conectar a sua conta, pedir e acompanhar autorizações de voo, só quando você usa</td><td>O token do SARPAS e o pedido que você envia (veja abaixo)</td></tr>
       <tr><td>Google Maps</td><td>O mapa da aba Mapa, do planejador de luz e do recibo do voo</td><td>A área do mapa mostrada; o SDK do Google também coleta dados técnicos de uso e de falhas, conforme a política do Google</td></tr>
       <tr><td>Busca de endereços (Geocoder do Android, em geral do Google)</td><td>Encontrar e dar nome a locais</td><td>O texto que você digita e, para dar nome a um ponto, a coordenada arredondada</td></tr>
       <tr><td>Servidor de tokens da Raven Drone Videos</td><td>Token temporário para acessar o Apple Weather, no app instalado pela loja</td><td>Um identificador aleatório desta instalação e o atestado do Google Play Integrity. O servidor não recebe a sua localização e não guarda nem registra esses dados</td></tr>
     </table>
     <p>As zonas do espaço aéreo do DECEA vêm dentro do app; a conferência é feita no aparelho. Esses serviços recebem também o endereço IP da conexão, como em qualquer acesso à internet, conforme as políticas de cada um.</p>
+
+    <h2 id="sarpas">Pedidos ao SARPAS (Brasil)</h2>
+    <p>Se você conectar a sua conta do SARPAS, o app guarda o token que você criou no SARPAS, e a sessão aberta com ele, criptografados com uma chave do Android Keystore. O app nunca pede a sua senha do SARPAS ou do gov.br.</p>
+    <p>Para montar o pedido, o app lê no DECEA os dados da sua conta (nome, piloto, aeronaves e perfis de operação) e, quando você abre a tela do SARPAS, confere o andamento dos pedidos que enviou pelo app. Esses dados aparecem no app, ficam só na memória enquanto ele está aberto e não são guardados por nós.</p>
+    <p>Quando você verifica a área ou envia um pedido, vão ao DECEA a área do voo (com as coordenadas exatas que você escolheu), a altura, o horário, as aeronaves, o piloto, o nome da operação, as anotações e os anexos que você incluiu. Tudo isso passa pelo servidor da Raven (Cloudflare Workers), que existe porque o DECEA exige que a chave do Provider fique num servidor. O servidor repassa ao DECEA e não guarda nada; os registros técnicos dele têm só a rota, o código da resposta e a duração. Para aceitar só cópias verdadeiras do app, ele usa o Google Play Integrity e uma chave guardada no Android Keystore deste aparelho, que não identificam você. O DECEA trata os dados conforme a política dele, como num pedido feito no site do SARPAS.</p>
+    <p>O app guarda no aparelho a lista dos pedidos que você enviou (protocolo, horário, local e estado), sem CPF, e-mail ou token. Para desconectar, toque em Desconectar no app; se quiser, revogue também o token no SARPAS.</p>
 
     <h2>Dados guardados no aparelho</h2>
     <p>As últimas previsões, o Kp, os avisos, os NOTAM, os locais salvos, os ajustes, seus dados de piloto e documentos, a frota, os seguros, as autorizações, o diário de voo, os registros importados do DJI Fly, os trabalhos com as assinaturas e os PDFs que você gera ficam no armazenamento privado do app, para ele funcionar sem internet. O backup do Android está desligado para o app. Nada disso é enviado ao desenvolvedor.</p>
