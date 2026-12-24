@@ -25,14 +25,14 @@
 <main class="texto">
   <div class="largura">
     <h1>Privacy Policy</h1>
-    <p class="atualizado">Last updated: December 21, 2026</p>
+    <p class="atualizado">Last updated: December 24, 2026</p>
     <p>Drone Briefing is an iPhone, iPad and Apple Watch app that helps you decide whether you can fly a drone at a place and time. It is designed to work on your device, with no account and no tracking. On Android? See the <a href="privacy-android.html">Android app's policy</a>.</p>
 
     <h2>Data we collect</h2>
     <p>None. Drone Briefing has no accounts, shows no ads, uses no analytics or tracking, and sends the developer no information about you or how you use the app. The only thing that goes through a server of ours is a SARPAS request, when you connect your account and send it, and it is not kept (see <a href="#sarpas">SARPAS requests</a>).</p>
 
     <h2>Location</h2>
-    <p>With your permission, the app uses the device's location to show the weather and rules where you are. The coordinate is rounded to about 1 km before it leaves the device and goes only to Apple Weather (WeatherKit) for the forecast, to aviationweather.gov for the nearest airport's observation and forecast, and, when the place is in the United States, to the public FAA, NWS and National Park Service services listed below. The places you save stay on the device. Address search and the map use Apple Maps.</p>
+    <p>With your permission, the app uses the device's location to show the weather and rules where you are. The coordinate is rounded to about 1 km before it leaves the device and goes only to Apple Weather (WeatherKit) for the forecast, to aviationweather.gov for the nearest airport's observation and forecast, and, when the place is in the United States, to the public FAA, NWS and National Park Service services listed below. To tell whether a hill hides the sun, in "Best time for the photo", the app asks a public elevation archive for the map blocks around the place: the request reveals the region, never the point. The places you save stay on the device. Address search and the map use Apple Maps.</p>
 
     <h2>What the app looks up online</h2>
     <table class="tabela">
@@ -48,6 +48,7 @@
       <tr><td>National Weather Service (USA)</td><td>Weather warnings</td><td>The rounded coordinate</td></tr>
       <tr><td>aviationweather.gov (NOAA)</td><td>Nearest airport observation and forecast (METAR and TAF), in the US and in Brazil</td><td>An area around the rounded coordinate</td></tr>
       <tr><td>National Park Service (USA)</td><td>National park boundaries</td><td>An area of about 3 km around the rounded coordinate</td></tr>
+      <tr><td>Copernicus GLO-30 relief (public archive on Amazon)</td><td>The hills that hide the sun, in "Best time for the photo" (from version 2.9)</td><td>The place's region, in blocks of about 30 km or more, never the point</td></tr>
     </table>
     <p>Like any internet request, these services also receive the connection's IP address, under their own policies.</p>
 

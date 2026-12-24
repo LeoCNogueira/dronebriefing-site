@@ -25,14 +25,14 @@
 <main class="texto">
   <div class="largura">
     <h1>Política de Privacidade</h1>
-    <p class="atualizado">Última atualização: 21 de dezembro de 2026</p>
+    <p class="atualizado">Última atualização: 24 de dezembro de 2026</p>
     <p>O Drone Briefing é um app para iPhone, iPad e Apple Watch que ajuda a decidir se dá para voar de drone num local e horário. Ele foi feito para funcionar no seu aparelho, sem conta e sem rastreio. Usa Android? Veja a <a href="privacy-android.html">política do app para Android</a>.</p>
 
     <h2>Dados que coletamos</h2>
     <p>Nenhum. O Drone Briefing não tem contas, não exibe anúncios, não usa ferramentas de análise ou rastreamento e não envia ao desenvolvedor nenhuma informação sobre você ou o uso do app. A única coisa que passa por um servidor nosso é o pedido ao SARPAS, quando você conecta a sua conta e envia, e ele não é guardado (veja <a href="#sarpas">Pedidos ao SARPAS</a>).</p>
 
     <h2>Localização</h2>
-    <p>Com a sua permissão, o app usa a localização do aparelho para mostrar o clima e as regras de onde você está. A coordenada é arredondada para cerca de 1 km antes de sair do aparelho e vai apenas para o Apple Weather (WeatherKit), para buscar a previsão, para o aviationweather.gov, para a observação e a previsão do aeródromo mais próximo, e, quando o local está nos Estados Unidos, para os serviços públicos da FAA, do NWS e do National Park Service listados abaixo. Os locais que você salva ficam no aparelho. A busca de endereços e o mapa usam o Apple Maps.</p>
+    <p>Com a sua permissão, o app usa a localização do aparelho para mostrar o clima e as regras de onde você está. A coordenada é arredondada para cerca de 1 km antes de sair do aparelho e vai apenas para o Apple Weather (WeatherKit), para buscar a previsão, para o aviationweather.gov, para a observação e a previsão do aeródromo mais próximo, e, quando o local está nos Estados Unidos, para os serviços públicos da FAA, do NWS e do National Park Service listados abaixo. Para saber se um morro tapa o sol, na "Melhor hora para a foto", o app pede a um arquivo público de relevo os blocos do mapa em volta do local: o pedido revela a região, nunca o ponto. Os locais que você salva ficam no aparelho. A busca de endereços e o mapa usam o Apple Maps.</p>
 
     <h2>O que o app consulta na internet</h2>
     <table class="tabela">
@@ -48,6 +48,7 @@
       <tr><td>National Weather Service (EUA)</td><td>Avisos meteorológicos</td><td>A coordenada arredondada</td></tr>
       <tr><td>aviationweather.gov (NOAA)</td><td>Observação e previsão do aeródromo mais próximo (METAR e TAF), no Brasil e nos EUA</td><td>Uma área em volta da coordenada arredondada</td></tr>
       <tr><td>National Park Service (EUA)</td><td>Limites dos parques nacionais</td><td>Uma área de cerca de 3 km em volta da coordenada arredondada</td></tr>
+      <tr><td>Relevo Copernicus GLO-30 (arquivo público na Amazon)</td><td>Os morros que tapam o sol, na "Melhor hora para a foto" (a partir da versão 2.9)</td><td>A região do local, em blocos de cerca de 30 km ou mais, nunca o ponto</td></tr>
     </table>
     <p>Esses serviços recebem também o endereço IP da conexão, como em qualquer acesso à internet, conforme as políticas de cada um.</p>
 
