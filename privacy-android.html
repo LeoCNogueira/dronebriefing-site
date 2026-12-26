@@ -25,14 +25,14 @@
 <main class="texto">
   <div class="largura">
     <h1>Política de Privacidade para Android</h1>
-    <p class="atualizado">Última atualização: 21 de dezembro de 2026</p>
+    <p class="atualizado">Última atualização: 26 de dezembro de 2026</p>
     <p>O Drone Briefing para Android ajuda a decidir se dá para voar de drone num local e horário. Ele foi feito para funcionar no seu aparelho, sem conta e sem rastreio. Usa iPhone, iPad ou Apple Watch? Veja a <a href="privacy.html">política do app para iPhone</a>.</p>
 
     <h2>Dados que coletamos</h2>
     <p>Nenhum dado pessoal. O app não tem contas, não exibe anúncios, não usa ferramentas de análise nem de relatório de falhas e não envia ao desenvolvedor nenhuma informação sobre você ou o uso do app. A única coisa que passa por um servidor nosso para chegar a outro lugar é o pedido ao SARPAS, quando você conecta a sua conta e envia, e ele não é guardado (veja <a href="#sarpas">Pedidos ao SARPAS</a>).</p>
 
     <h2>Localização</h2>
-    <p>Com a sua permissão, o app usa a localização aproximada do aparelho, só enquanto está aberto, para mostrar o clima e as regras de onde você está. A coordenada é arredondada para cerca de 1 km antes de sair do aparelho e vai apenas para o Apple Weather (WeatherKit), para buscar a previsão; no Brasil e nos EUA, para o aviationweather.gov, para a observação e a previsão do aeródromo mais próximo; e, nos EUA, para a FAA, o NWS e o National Park Service, para o espaço aéreo, os avisos e os limites dos parques nacionais. Os locais que você salva e os seus ajustes ficam no aparelho.</p>
+    <p>Com a sua permissão, o app usa a localização aproximada do aparelho, só enquanto está aberto, para mostrar o clima e as regras de onde você está. A coordenada é arredondada para cerca de 1 km antes de sair do aparelho e vai apenas para o Apple Weather (WeatherKit), para buscar a previsão; no Brasil e nos EUA, para o aviationweather.gov, para a observação e a previsão do aeródromo mais próximo; e, nos EUA, para a FAA, o NWS e o National Park Service, para o espaço aéreo, os avisos e os limites dos parques nacionais. Na "Melhor hora para a foto", nos locais salvos, o app pede a um arquivo público de relevo os blocos do mapa em volta do local, que revelam a região, nunca o ponto. Para desenhar os prédios na vista da câmera, ele lê de um arquivo público do Google um quadrado de 2 km, que revela o bairro, nunca o ponto. Os locais que você salva e os seus ajustes ficam no aparelho.</p>
     <p>Com alertas ou widgets ligados, o app também busca a previsão em segundo plano, com a mesma coordenada arredondada dos locais escolhidos ou do último lugar em que esteve aberto; ele nunca pede a sua localização em segundo plano. Os alertas e lembretes são notificações locais, planejadas no aparelho: nenhum servidor envia notificações.</p>
 
     <h2>Fotos, vídeos e registros do drone</h2>
@@ -52,7 +52,9 @@
       <tr><td>DECEA (AISWEB)</td><td>NOTAM do Brasil</td><td>Nada sobre você ou o local: o app baixa a lista do país e confere o local no aparelho</td></tr>
       <tr><td>DECEA (consulta pública do SARPAS)</td><td>Situação, área e horário de uma autorização, quando você adiciona ou abre uma</td><td>Só o protocolo que você colou, nada sobre você ou o local</td></tr>
       <tr><td>DECEA (SARPAS, pelo servidor da Raven)</td><td>Conectar a sua conta, pedir e acompanhar autorizações de voo, só quando você usa</td><td>O token do SARPAS e o pedido que você envia (veja abaixo)</td></tr>
-      <tr><td>Google Maps</td><td>O mapa da aba Mapa, do planejador de luz e do recibo do voo</td><td>A área do mapa mostrada; o SDK do Google também coleta dados técnicos de uso e de falhas, conforme a política do Google</td></tr>
+      <tr><td>Relevo Copernicus GLO-30 (arquivo público na Amazon)</td><td>Os morros que tapam o sol e a vista da câmera em 3D, na "Melhor hora para a foto" (a partir da versão 3.0)</td><td>A região do local, em blocos de cerca de 30 km ou mais, nunca o ponto</td></tr>
+      <tr><td>Google Open Buildings 2.5D (arquivo público no Google Cloud)</td><td>Os prédios na vista da câmera em 3D (a partir da versão 3.0)</td><td>Um quadrado de 2 km em volta do local, o mesmo para qualquer ponto em cerca de 500 m: o bairro, nunca o ponto</td></tr>
+      <tr><td>Google Maps</td><td>O mapa da aba Mapa, do planejador de luz, da vista da câmera e do recibo do voo</td><td>A área do mapa mostrada; o SDK do Google também coleta dados técnicos de uso e de falhas, conforme a política do Google</td></tr>
       <tr><td>Busca de endereços (Geocoder do Android, em geral do Google)</td><td>Encontrar e dar nome a locais</td><td>O texto que você digita e, para dar nome a um ponto, a coordenada arredondada</td></tr>
       <tr><td>Servidor de tokens da Raven Drone Videos</td><td>Token temporário para acessar o Apple Weather, no app instalado pela loja</td><td>Um identificador aleatório desta instalação e o atestado do Google Play Integrity. O servidor não recebe a sua localização e não guarda nem registra esses dados</td></tr>
     </table>
